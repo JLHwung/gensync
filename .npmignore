@@ -5,3 +5,4 @@
 .github/
 yarn.lock
 test/
+benchmark.mjs
